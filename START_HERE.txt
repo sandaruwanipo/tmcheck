@@ -1,0 +1,6 @@
+TEIS V0.5.1 — Summary import correction
+Close the previous TEIS server, extract this ZIP, run TEIS_Start.bat, and refresh http://127.0.0.1:8765/.
+Run TEIS_Setup.bat if PDF support is missing. Existing Chrome companion V1.4 remains compatible.
+Drop a PDF on Overview. Application fields appear immediately, even before saving or NIPO collection. Import errors are shown in the notice. NIPO and WIPO tabs retain application details.
+Existing local database is reused; back up before updating. NIPO automated collection requires permission and companion setup.
+Verified: sample 316624.pdf extraction, Python tests (8 pass, 1 skip), JavaScript syntax and smart-search assertions. Windows browser drag/drop and live NIPO not verified.

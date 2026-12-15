@@ -1,0 +1,15 @@
+test_invalid (test_pdf.PDFTests.test_invalid) ... ok
+test_missing (test_pdf.PDFTests.test_missing) ... ok
+test_multiple (test_pdf.PDFTests.test_multiple) ... ok
+test_sample (test_pdf.PDFTests.test_sample) ... ok
+test_empty (test_server.Tests.test_empty) ... ok
+test_invalid (test_server.Tests.test_invalid) ... ok
+test_invalid_evidence (test_server.Tests.test_invalid_evidence) ... ok
+test_roundtrip (test_server.Tests.test_roundtrip) ... ok
+test_synthetic (test_word.WordTests.test_synthetic) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.040s
+
+OK
+Smart search assertions passed

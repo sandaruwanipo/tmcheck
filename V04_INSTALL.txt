@@ -1,0 +1,10 @@
+TEIS Web V0.4 — experimental direct NIPO bridge
+1. Export a backup from V0.3 before upgrading. Stop its server.
+2. Extract this ZIP. Run TEIS_Setup.bat if dependencies are not installed, then TEIS_Start.bat.
+3. In Chrome open chrome://extensions, enable Developer mode, disable older TEIS companions, and Load unpacked: companion/teis_v13 (manifest version 1.4.0).
+4. Refresh http://127.0.0.1:8765/ in Chrome. Import or open an application, verify name, class and application number. Open NIPO tab.
+5. Only if authorized for automated collection, check the authorization box. Generate NIPO report. Suggested buttons append results; no CSV transfer needed. Stop after current page if necessary.
+6. Verify coverage, candidate numbers, classes, statuses and original pages. The default 10-page cap is adjustable to 60; no guarantee of exhaustive coverage. Empty results and extraction failure are not distinguished. Successful search pages remain open; close when finished. Keep the TEIS page open during collection; use one TEIS tab and do not edit or switch cases while collecting.
+7. WIPO and Google remain assisted. Existing CSV workflow remains available.
+Test: import 316624.pdf; verify details; search a known mark/class; compare first page with NIPO; verify lower numbers only, all statuses, class matching, suggestion accumulation, duplicate removal, stop, restart persistence, missing extension error.
+Local tests: JS syntax checks for new bridge scripts and app passed; smart search assertions passed; Python suite 9 tests, 1 skipped. Live Chrome/NIPO and Windows integration not tested in build environment. No authorization to automate inferred.
