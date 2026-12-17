@@ -1,9 +1,8 @@
-TEIS Lite — Trademark Examination
-Host the files in this folder on GitHub Pages or any HTTPS static host.
-To test locally, run python -m http.server 8000 from this folder and visit http://localhost:8000.
-Do not open index.html with file:// because ES module and PDF worker loading require HTTP.
-PDF/DOCX processing stays in your browser; scans without text require manual entry.
-NIPO search links open the public register. Apply Nice class in the register. Import CSV from the already-installed companion extension or add genuine records manually. Only classes matching the application and lower application numbers (if entered) appear; all statuses are retained.
-WIPO search links use the provided URL structure with Registered and Pending filters. Confirm class and status on WIPO, especially classes other than 30.
-Google opens targeted searches; verify source and enter findings yourself.
-No database record retrieval is automatic. No sample records are preloaded. Examination data is held in memory for the current session; print before closing.
+TEIS Lite V1.1 — GitHub Pages
+1. Extract all files into your existing GitHub Pages repository root. Replace the matching old files.
+2. Commit and push. Refresh the deployed site after GitHub Pages finishes.
+3. Prepare examination from IPAS summary PDF/DOCX or manual details.
+4. Open NIPO exact/variant search, choose card view, print to PDF, import into NIPO results box. Print every result page for full coverage.
+5. View reported count (latest report), unique collected records and filtered records. Show all collected to inspect excluded records. Repeated application numbers are deduplicated across searches.
+6. WIPO and Google official search links remain available. No live API retrieval or companion extension is required for PDF import.
+PDFs stay in browser memory. The parser was tested against the 45-result sample, including split cards; other layouts, image-only scans and truncated values require verification. No PDF data is included in this ZIP. Do not commit confidential application documents. 
