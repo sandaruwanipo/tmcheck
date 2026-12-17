@@ -1,3 +1,6 @@
+TEIS Lite V1.1.1 — GitHub cache-safe update
+Extract ALL files into the existing GitHub Pages publishing folder. Replace index.html; commit and push. New asset filenames prevent old V1.0/V1.1 scripts from being reused. Wait for Pages deployment, open https://sandaruwanipo.github.io/tmcheck/?v=111 and verify the header says Engine V1.1.1 · PDF import ready.
+
 TEIS Lite V1.1 — GitHub Pages
 1. Extract all files into your existing GitHub Pages repository root. Replace the matching old files.
 2. Commit and push. Refresh the deployed site after GitHub Pages finishes.
